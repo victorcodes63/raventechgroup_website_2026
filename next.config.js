@@ -5,6 +5,18 @@ const nextConfig = {
     root: __dirname,
   },
   images: {
+    localPatterns: [
+      {
+        pathname: '/images/**',
+      },
+      {
+        pathname: '/og/**',
+      },
+      {
+        pathname: '/api/screenshot',
+        search: '*',
+      },
+    ],
     remotePatterns: [
       {
         protocol: 'https',

@@ -129,6 +129,7 @@ export default async function CaseStudyDetailPage({ params }: PageProps) {
       subtitle: r.industry,
       image: img.src,
       imageAlt: r.heroImageAlt,
+      unoptimized: img.unoptimized,
     }
   })
 

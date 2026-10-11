@@ -9,6 +9,7 @@ export type RelatedCard = {
   subtitle?: string
   image: string
   imageAlt: string
+  unoptimized?: boolean
 }
 
 type RelatedContentProps = {
@@ -46,6 +47,7 @@ export function RelatedContent({ eyebrow, heading, cards, footerLink }: RelatedC
                   fill
                   sizes="(min-width: 768px) 33vw, 100vw"
                   className="object-cover transition duration-500 group-hover/card:scale-[1.02]"
+                  unoptimized={c.unoptimized}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" aria-hidden />
               </div>
