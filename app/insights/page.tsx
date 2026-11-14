@@ -18,13 +18,13 @@ export const metadata: Metadata = {
     siteName: 'Raven Tech Group',
     type: 'website',
     locale: 'en_KE',
-    images: [{ url: `${siteUrl}/og/default.png`, width: 1200, height: 630 }],
+    images: [{ url: `${siteUrl}/og-image.png`, width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Field Notes | Raven Tech Group',
     description: 'M-Pesa engineering, SACCO technology, and execution insights from Nairobi.',
-    images: [`${siteUrl}/og/default.png`],
+    images: [`${siteUrl}/og-image.png`],
   },
   robots: { index: true, follow: true },
 }
@@ -43,7 +43,7 @@ function insightsBlogJsonLd() {
       url: siteUrl,
       logo: {
         '@type': 'ImageObject',
-        url: `${siteUrl}/images/favicon/web-app-manifest-512x512.png`,
+        url: `${siteUrl}/brand/raven-logo-light.png`,
       },
     },
     blogPost: insightsOrderedFeaturedFirst.map((insight) => ({

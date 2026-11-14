@@ -315,20 +315,6 @@ export const homeAccordionHeroButtonVariants = {
   },
 }
 
-// ─── Problems section ────────────────────────────────────────────────────────
-
-const problemsEase: [number, number, number, number] = [0.22, 1, 0.36, 1]
-
-/** Amber CTA banner at the bottom of the Problems section: subtle scale-up. */
-export const problemsBannerVariants: Variants = {
-  hidden: { opacity: 0, scale: 0.98 },
-  visible: {
-    opacity: 1,
-    scale: 1,
-    transition: { duration: 0.6, ease: problemsEase },
-  },
-}
-
 // ─────────────────────────────────────────────────────────────────────────────
 
 /**

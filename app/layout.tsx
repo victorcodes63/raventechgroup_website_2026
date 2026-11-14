@@ -1,4 +1,4 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
 import { Manrope } from 'next/font/google'
 import 'lenis/dist/lenis.css'
 import './globals.css'
@@ -43,21 +43,13 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: '/images/favicon/favicon.ico', sizes: 'any' },
-      { url: '/images/favicon/favicon.svg', type: 'image/svg+xml' },
-      { url: '/images/favicon/favicon-96x96.png', sizes: '96x96', type: 'image/png' },
+      { url: '/favicon.ico?v=2', sizes: '48x48' },
+      { url: '/favicon.svg?v=2', type: 'image/svg+xml' },
+      { url: '/favicon-96x96.png?v=2', sizes: '96x96', type: 'image/png' },
     ],
-    apple: [
-      { url: '/images/favicon/apple-touch-icon.png', sizes: '180x180', type: 'image/png' },
-    ],
-    other: [
-      {
-        rel: 'apple-touch-icon-precomposed',
-        url: '/images/favicon/apple-touch-icon.png',
-      },
-    ],
+    apple: '/apple-touch-icon.png?v=2',
   },
-  manifest: '/images/favicon/site.webmanifest',
+  manifest: '/site.webmanifest',
   openGraph: {
     type: 'website',
     locale: 'en_KE',
@@ -67,7 +59,7 @@ export const metadata: Metadata = {
     siteName: 'Raven Tech Group',
     images: [
       {
-        url: '/og/default.png',
+        url: '/og-image.png',
         width: 1200,
         height: 630,
         alt: 'Raven Tech Group — Technology that African businesses run on',
@@ -81,7 +73,7 @@ export const metadata: Metadata = {
     creator: '@raventechgroup',
     images: [
       {
-        url: '/og/default.png',
+        url: '/og-image.png',
         width: 1200,
         height: 630,
         alt: 'Raven Tech Group — Technology that African businesses run on',
@@ -103,6 +95,10 @@ export const metadata: Metadata = {
     google: '22nvcrl04-2IRlAkERr-6ib_TAw50M3poVrxxBjW1RQ',
     // yandex: 'your-yandex-verification-code',
   },
+}
+
+export const viewport: Viewport = {
+  themeColor: '#0A0A0A',
 }
 
 export default function RootLayout({

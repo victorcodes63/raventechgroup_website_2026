@@ -6,9 +6,7 @@ export function OrganizationSchema() {
     url: 'https://www.raventechgroup.com',
     logo: {
       '@type': 'ImageObject',
-      url: 'https://www.raventechgroup.com/images/favicon/web-app-manifest-512x512.png',
-      width: 512,
-      height: 512,
+      url: 'https://www.raventechgroup.com/brand/raven-logo-light.png',
     },
     description:
       'Raven Tech Group builds, transforms, and secures technology infrastructure for SACCOs, fintechs, and growth-stage businesses across East Africa.',
@@ -71,7 +69,7 @@ export function LocalBusinessSchema() {
     '@type': 'LocalBusiness',
     '@id': 'https://www.raventechgroup.com',
     name: 'Raven Tech Group',
-    image: 'https://www.raventechgroup.com/images/logos/raven_logo.png',
+    image: 'https://www.raventechgroup.com/brand/raven-logo-light.png',
     description:
       'Software development, cloud, integration, and IT consulting for businesses in Nairobi and East Africa.',
     address: {

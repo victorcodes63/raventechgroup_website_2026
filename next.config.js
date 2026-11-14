@@ -10,7 +10,13 @@ const nextConfig = {
         pathname: '/images/**',
       },
       {
+        pathname: '/brand/**',
+      },
+      {
         pathname: '/og/**',
+      },
+      {
+        pathname: '/og-image.png',
       },
       {
         pathname: '/api/screenshot',

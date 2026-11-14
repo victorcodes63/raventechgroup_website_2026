@@ -4,8 +4,8 @@ import { useState, useEffect, useRef, useCallback } from 'react'
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion'
 import { ChevronDown, Menu, X } from 'lucide-react'
 import Link from 'next/link'
-import Image from 'next/image'
 import { usePathname } from 'next/navigation'
+import Logo from '@/components/Logo'
 import { ServicesMegaMenu } from '@/components/layout/ServicesMegaMenu'
 import { NavDropdownPanel } from '@/components/layout/NavDropdownPanel'
 import { services } from '@/lib/data/services'
@@ -216,24 +216,13 @@ export function Header() {
           <div className="relative overflow-visible">
             <nav aria-label="Main navigation">
               <div className="relative flex h-[60px] w-full items-stretch gap-3 overflow-visible md:h-[72px] md:gap-6">
-                <Link href="/" className="flex flex-shrink-0 items-center space-x-2 touch-manipulation">
-                  <motion.div
-                    whileHover={reducedMotion ? undefined : { scale: 1.02 }}
-                    whileTap={reducedMotion ? undefined : { scale: 0.98 }}
-                    className="flex items-center space-x-6"
-                  >
-                    <div className="relative h-8 w-8 md:h-9 md:w-9">
-                      <Image
-                        src="/images/logos/raven-Square%20Icon.png"
-                        alt="Raven Tech Group logo"
-                        fill
-                        sizes="(max-width: 768px) 32px, 36px"
-                        className="object-contain"
-                        priority
-                      />
-                    </div>
-                  </motion.div>
-                </Link>
+                <motion.div
+                  whileHover={reducedMotion ? undefined : { scale: 1.02 }}
+                  whileTap={reducedMotion ? undefined : { scale: 0.98 }}
+                  className="flex flex-shrink-0 items-center touch-manipulation"
+                >
+                  <Logo tone="dark" variant="mark" height={40} />
+                </motion.div>
 
                 <div className="hidden min-w-0 flex-1 items-stretch justify-center overflow-visible md:flex md:justify-center">
                   <div className="flex h-full items-center gap-x-3 px-1 lg:gap-x-4 xl:gap-x-6">

@@ -1,10 +1,10 @@
 'use client'
 
-import Image from 'next/image'
 import Link from 'next/link'
 import { type ReactNode } from 'react'
 import { Linkedin, Twitter } from 'lucide-react'
 
+import Logo from '@/components/Logo'
 import { ScrollReveal } from '@/components/motion/ScrollReveal'
 import { FooterGlowOutro } from '@/components/layout/FooterGlowOutro'
 import { CTAButton } from '@/components/ui/CTAButton'
@@ -119,19 +119,9 @@ export function Footer() {
         <div className="site-shell py-16 lg:py-20">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-4">
-              <Link
-                href="/"
-                className="inline-flex touch-manipulation focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFA91F] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A0A0A]"
-              >
-                <Image
-                  src="/images/logos/raven_logo.png"
-                  alt="Raven Tech Group"
-                  width={694}
-                  height={253}
-                  className="h-10 w-auto max-w-[min(100%,18rem)] object-contain object-left"
-                  priority
-                />
-              </Link>
+              <div className="inline-flex touch-manipulation focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFA91F] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A0A0A]">
+                <Logo tone="dark" height={44} />
+              </div>
               <p className="mt-5 max-w-xs text-sm leading-relaxed text-white/55">
                 Technology consultancy helping Kenyan and African businesses build the systems their ambition requires.
                 We also build and operate our own products — starting with{' '}

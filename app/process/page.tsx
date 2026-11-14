@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     siteName: 'Raven Tech Group',
     type: 'website',
     locale: 'en_KE',
-    images: [{ url: '/og/default.png', width: 1200, height: 630 }],
+    images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',

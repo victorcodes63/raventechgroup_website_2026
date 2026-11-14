@@ -54,7 +54,7 @@ function blogPostingJsonLd(args: {
       url: siteUrl,
       logo: {
         '@type': 'ImageObject',
-        url: `${siteUrl}/images/favicon/web-app-manifest-512x512.png`,
+        url: `${siteUrl}/brand/raven-logo-light.png`,
       },
     },
     image: imageUrl,

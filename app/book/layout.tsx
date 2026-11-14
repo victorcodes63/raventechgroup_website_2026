@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     type: 'website',
     url: BOOK_CANONICAL,
     siteName: 'Raven Tech Group',
-    images: [{ url: '/og/default.png', width: 1200, height: 630, alt: 'Raven Tech Group' }],
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Raven Tech Group' }],
   },
   twitter: {
     card: 'summary_large_image',

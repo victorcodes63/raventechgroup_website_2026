@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     siteName: 'Raven Tech Group',
     locale: 'en_KE',
     type: 'website',
-    images: [{ url: '/og/default.png', width: 1200, height: 630 }],
+    images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
   alternates: { canonical: `${site}/products` },
   robots: { index: true, follow: true },
