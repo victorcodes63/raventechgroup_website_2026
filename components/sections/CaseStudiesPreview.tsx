@@ -4,7 +4,11 @@ import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import { motion, useReducedMotion } from 'framer-motion'
-import { caseStudiesOrdered, getCaseStudyImageSrc } from '@/lib/data/caseStudies'
+import {
+  caseStudiesOrdered,
+  getCaseStudyImageSrc,
+  getHomepageCaseStudies,
+} from '@/lib/data/caseStudies'
 import { CaseStudyClientLogoBadge } from '@/components/case-studies/CaseStudyClientLogoBadge'
 import { CTAButton } from '@/components/ui/CTAButton'
 import { MobileSwipeCard, MobileSwipeRail } from '@/components/ui/MobileSwipeRail'
@@ -314,7 +318,7 @@ export function CaseStudiesPreview() {
   const reduced = useReducedMotion()
   const sectionRef = useRef<HTMLElement | null>(null)
   useScrubReveal(sectionRef, { reduced })
-  const [featured, firstSupport, secondSupport] = caseStudiesOrdered
+  const [featured, firstSupport, secondSupport] = getHomepageCaseStudies()
   const liveCount = caseStudiesOrdered.filter((study) => study.status === 'live').length
 
   return (

@@ -584,6 +584,23 @@ export const caseStudiesOrdered: CaseStudy[] = [...caseStudies].sort((a, b) => {
   return b.publishedAt.localeCompare(a.publishedAt)
 })
 
+/** Homepage CaseStudiesPreview order — featured strip + two support cards */
+export const homepageCaseStudySlugs = [
+  'eagle-hr-consultants',
+  'stride',
+  'brown-paper',
+] as const
+
+export function getHomepageCaseStudies(): CaseStudy[] {
+  return homepageCaseStudySlugs.map((slug) => {
+    const study = caseStudies.find((s) => s.slug === slug)
+    if (!study) {
+      throw new Error(`Homepage case study missing: ${slug}`)
+    }
+    return study
+  })
+}
+
 const CASE_STUDY_SEO: Record<string, { title: string; description: string; keywords: string[] }> = {
   'eagle-hr-consultants': {
     title: 'Eagle HR Consultants — HR platform Nairobi',
